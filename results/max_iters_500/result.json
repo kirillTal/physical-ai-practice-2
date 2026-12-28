@@ -1,0 +1,20 @@
+{
+  "name": "max_iters_500",
+  "envs": 4096,
+  "iters": 500,
+  "seed": 1,
+  "change": {},
+  "seconds": 2231.8076840969998,
+  "resumed_after": [],
+  "log_time": false,
+  "hardware": "Tesla T4",
+  "mean_reward": 1361.16650390625,
+  "checkpoint": "model_499.pt",
+  "first": 96.99427032470703,
+  "tail_mean": 1342.817890625,
+  "prev_mean": 1305.7243701171874,
+  "median_cm": 1.0119698171496292,
+  "success": 8,
+  "lifted": 10,
+  "reached": 10
+}

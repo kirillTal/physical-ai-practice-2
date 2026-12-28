@@ -1,0 +1,22 @@
+{
+  "name": "box_target_strong",
+  "envs": 4096,
+  "iters": 1001,
+  "seed": 1,
+  "change": {
+    "box_target": 40.0
+  },
+  "seconds": 4470.251982395001,
+  "resumed_after": [],
+  "log_time": false,
+  "hardware": "Tesla T4",
+  "mean_reward": 1038.2645263671875,
+  "checkpoint": "model_1000.pt",
+  "first": 96.99427032470703,
+  "tail_mean": 1051.9671374511718,
+  "prev_mean": 1046.190682373047,
+  "median_cm": 38.52324204764449,
+  "success": 0,
+  "lifted": 0,
+  "reached": 10
+}

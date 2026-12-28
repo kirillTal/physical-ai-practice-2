@@ -1,0 +1,7 @@
+{
+  "name": "max_iters_500",
+  "envs": 4096,
+  "iters": 500,
+  "seed": 1,
+  "change": {}
+}

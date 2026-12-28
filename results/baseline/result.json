@@ -1,0 +1,22 @@
+{
+  "name": "baseline",
+  "envs": 4096,
+  "iters": 1001,
+  "seed": 1,
+  "change": {},
+  "seconds": 4564.872292327001,
+  "resumed_after": [
+    100
+  ],
+  "log_time": true,
+  "hardware": "Tesla T4",
+  "mean_reward": 1415.9791259765625,
+  "checkpoint": "model_1000.pt",
+  "first": 96.99427032470703,
+  "tail_mean": 1344.9960546875,
+  "prev_mean": 1335.1307641601563,
+  "median_cm": 0.9169533347234045,
+  "success": 10,
+  "lifted": 10,
+  "reached": 9
+}
