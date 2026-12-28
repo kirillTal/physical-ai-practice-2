@@ -1,0 +1,16 @@
+playground==0.1.0
+rsl-rl-lib==5.4.1
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+jax[cuda12]==0.6.2
+numpy==2.2.6
+brax==0.13.0
+flax==0.11.1
+orbax-checkpoint==0.11.23
+optax==0.2.5
+warp-lang==1.12.0
+matplotlib
+tensorboard
+torch==2.8.0
+torchvision==0.23.0
+tensordict==0.10.0

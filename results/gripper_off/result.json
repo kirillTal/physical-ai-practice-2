@@ -1,0 +1,22 @@
+{
+  "name": "gripper_off",
+  "envs": 4096,
+  "iters": 1001,
+  "seed": 1,
+  "change": {
+    "gripper_box": 0.0
+  },
+  "seconds": 3945.6842944219998,
+  "resumed_after": [],
+  "log_time": false,
+  "hardware": "Tesla T4",
+  "mean_reward": 82.20745849609375,
+  "checkpoint": "model_1000.pt",
+  "first": 58.88593292236328,
+  "tail_mean": 82.20160491943359,
+  "prev_mean": 82.19914886474609,
+  "median_cm": 38.52324235671853,
+  "success": 0,
+  "lifted": 0,
+  "reached": 0
+}

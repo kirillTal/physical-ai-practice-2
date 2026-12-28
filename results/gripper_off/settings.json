@@ -1,0 +1,9 @@
+{
+  "name": "gripper_off",
+  "envs": 4096,
+  "iters": 1001,
+  "seed": 1,
+  "change": {
+    "gripper_box": 0.0
+  }
+}
