@@ -1,0 +1,24 @@
+{
+  "name": "qpos_strong",
+  "envs": 4096,
+  "iters": 1001,
+  "seed": 1,
+  "change": {
+    "robot_target_qpos": 30.0
+  },
+  "seconds": 4003.3096544039986,
+  "resumed_after": [
+    800
+  ],
+  "log_time": false,
+  "hardware": "Tesla T4",
+  "mean_reward": 4533.51708984375,
+  "checkpoint": "model_1000.pt",
+  "first": 2314.72412109375,
+  "tail_mean": 4532.81216796875,
+  "prev_mean": 4532.29275390625,
+  "median_cm": 38.52324221140463,
+  "success": 0,
+  "lifted": 0,
+  "reached": 0
+}

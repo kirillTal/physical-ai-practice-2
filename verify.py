@@ -69,6 +69,11 @@ def verify(archive):
             ys = [float(r["mean_reward"]) for r in curve]
             check(len(xs) >= 100 and 0 <= xs[0] and sorted(set(xs)) == xs and xs[-1] == last,
                   "номера итераций")
+            # До окончания первого эпизода (150 шагов) может пройти до 3 полных итераций.
+            warmup = {start + step for start in [0] + [i+1 for i in result.get("resumed_after", [])]
+                      for step in range(3)}
+            missing = set(range(p["iters"])) - set(xs)
+            check(missing <= warmup, "разрыв кривой вне первых итераций каждого сеанса")
             check(all(map(math.isfinite, ys)), "награда не является конечным числом")
             check(z.read(d + "reward.png").startswith(b"\x89PNG\r\n\x1a\n"), "изображение")
             episodes = rows(d + "episodes.csv")

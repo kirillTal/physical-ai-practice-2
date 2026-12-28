@@ -1,0 +1,9 @@
+{
+  "name": "qpos_strong",
+  "envs": 4096,
+  "iters": 1001,
+  "seed": 1,
+  "change": {
+    "robot_target_qpos": 30.0
+  }
+}
